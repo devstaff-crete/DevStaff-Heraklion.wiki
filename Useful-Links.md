@@ -7,6 +7,13 @@
 * http://agilecrete.org/
 * http://devitconf.org/
 
+## Education
+* https://www.coursera.org/
+* https://www.codecademy.com/
+
+## Organizations
+* https://code.org/
+
 ## Podcasts
 * http://devastation.tv/
 * http://ssmap.tumblr.com/
